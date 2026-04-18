@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colored-Maker Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #333;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    header {
+      background-color: rgba(0,0,0,0.6);
+      padding: 20px;
+      text-align: center;
+      color: #fff;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    h2 {
+      color: #444;
+      margin-top: 30px;
+    }
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .gallery {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+    .gallery div {
+      width: 150px;
+      height: 150px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #fff;
+    }
+    .color1 {background: #ff6f61;}
+    .color2 {background: #6b5b95;}
+    .color3 {background: #88b04b;}
+    .color4 {background: #f7cac9;}
+    .color5 {background: #92a8d1;}
+    footer {
+      background-color: rgba(0,0,0,0.6);
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      color: #fff;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎨 Colored-Maker</h1>
+    <p>Create, explore, and play with colors</p>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h2>Project Overview</h2>
+      <p>Colored-Maker is a creative tool designed to help users generate, mix, and explore color palettes for design projects, art, and inspiration.</p>
+    </div>
+
+    <div class="section">
+      <h2>Features</h2>
+      <ul>
+        <li>Generate random color palettes</li>
+        <li>Save and share favorite palettes</li>
+        <li>Explore trending color combinations</li>
+        <li>Responsive design for all devices</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <div class="color1">#FF6F61</div>
+        <div class="color2">#6B5B95</div>
+        <div class="color3">#88B04B</div>
+        <div class="color4">#F7CAC9</div>
+        <div class="color5">#92A8D1</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Impact</h2>
+      <p>Colored-Maker empowers designers, artists, and hobbyists to experiment with colors, making creativity more accessible and fun.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Colored-Maker Portfolio</p>
+  </footer>
+</body>
+</html>
